@@ -117,9 +117,9 @@ Supporting undergraduate courses:
 
 <div align="center">
 
-<img height="180" src="https://cdn.jsdelivr.net/gh/heshamebaid/heshamebaid@main/profile/stats.svg?v=20261214" alt="GitHub Stats" />
+<img height="180" src="https://cdn.jsdelivr.net/gh/heshamebaid/heshamebaid@main/profile/stats.svg?v=20261214b" alt="GitHub Stats" />
 &nbsp;
-<img height="180" src="https://cdn.jsdelivr.net/gh/heshamebaid/heshamebaid@main/profile/top-langs.svg?v=20261214" alt="Top Languages" />
+<img height="180" src="https://cdn.jsdelivr.net/gh/heshamebaid/heshamebaid@main/profile/top-langs.svg?v=20261214b" alt="Top Languages" />
 
 <br/><br/>
 
@@ -131,13 +131,13 @@ Supporting undergraduate courses:
 
 <br/><br/>
 
-<img src="https://cdn.jsdelivr.net/gh/heshamebaid/heshamebaid@main/profile/profile-details.svg?v=20261214" alt="Profile Summary" />
+<img src="https://cdn.jsdelivr.net/gh/heshamebaid/heshamebaid@main/profile/profile-details.svg?v=20261214b" alt="Profile Summary" />
 
 <br/>
 
-<img src="https://cdn.jsdelivr.net/gh/heshamebaid/heshamebaid@main/profile/repos-per-language.svg?v=20261214" alt="Repos Per Language" />
+<img src="https://cdn.jsdelivr.net/gh/heshamebaid/heshamebaid@main/profile/repos-per-language.svg?v=20261214b" alt="Repos Per Language" />
 &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/heshamebaid/heshamebaid@main/profile/most-commit-language.svg?v=20261214" alt="Most Commit Language" />
+<img src="https://cdn.jsdelivr.net/gh/heshamebaid/heshamebaid@main/profile/most-commit-language.svg?v=20261214b" alt="Most Commit Language" />
 
 </div>
 
