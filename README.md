@@ -117,9 +117,9 @@ Supporting undergraduate courses:
 
 <div align="center">
 
-<img height="180" src="./profile/stats.svg" alt="GitHub Stats" />
+<img height="180" src="./profile/stats.svg?v=2" alt="GitHub Stats" />
 &nbsp;
-<img height="180" src="./profile/top-langs.svg" alt="Top Languages" />
+<img height="180" src="./profile/top-langs.svg?v=2" alt="Top Languages" />
 
 <br/><br/>
 
@@ -131,13 +131,13 @@ Supporting undergraduate courses:
 
 <br/><br/>
 
-<img src="./profile/profile-details.svg" alt="Profile Summary" />
+<img src="./profile/profile-details.svg?v=2" alt="Profile Summary" />
 
 <br/>
 
-<img src="./profile/repos-per-language.svg" alt="Repos Per Language" />
+<img src="./profile/repos-per-language.svg?v=2" alt="Repos Per Language" />
 &nbsp;
-<img src="./profile/most-commit-language.svg" alt="Most Commit Language" />
+<img src="./profile/most-commit-language.svg?v=2" alt="Most Commit Language" />
 
 </div>
 
