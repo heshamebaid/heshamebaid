@@ -14,8 +14,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # Prefer STATS_GITHUB_TOKEN (classic PAT with repo + read:user) for private
-      # contributions. Falls back to GITHUB_TOKEN for public stats.
+      # STATS_GITHUB_TOKEN must be a classic PAT with repo + read:user so private
+      # org commits/PRs are counted. GITHUB_TOKEN alone only sees public stats.
+      - name: Require STATS_GITHUB_TOKEN
+        env:
+          STATS_TOKEN: ${{ secrets.STATS_GITHUB_TOKEN }}
+        run: |
+          if [ -z "$STATS_TOKEN" ]; then
+            echo "::error::Add repo secret STATS_GITHUB_TOKEN (classic PAT: repo + read:user)"
+            exit 1
+          fi
+
       - name: Generate stats card
         uses: stats-organization/github-readme-stats-action@v2
         with:
@@ -23,7 +32,8 @@ jobs:
           options: >-
             username=${{ github.repository_owner }}&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=0EA5E9&text_color=C9D1D9&include_all_commits=true&rank_icon=github
           path: profile/stats.svg
-          token: ${{ secrets.STATS_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.STATS_GITHUB_TOKEN }}
+          fail_on_error: true
 
       - name: Generate top languages card
         uses: stats-organization/github-readme-stats-action@v2
@@ -32,13 +42,14 @@ jobs:
           options: >-
             username=${{ github.repository_owner }}&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&langs_count=8
           path: profile/top-langs.svg
-          token: ${{ secrets.STATS_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.STATS_GITHUB_TOKEN }}
+          fail_on_error: true
 
       - name: Generate profile summary cards
         continue-on-error: true
         uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
-          GITHUB_TOKEN: ${{ secrets.STATS_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.STATS_GITHUB_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
           BRANCH_NAME: main
