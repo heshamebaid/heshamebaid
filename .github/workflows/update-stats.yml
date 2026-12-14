@@ -30,7 +30,7 @@ jobs:
         with:
           card: stats
           options: >-
-            username=${{ github.repository_owner }}&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=0EA5E9&text_color=C9D1D9&include_all_commits=true&rank_icon=github
+            username=${{ github.repository_owner }}&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=0EA5E9&text_color=C9D1D9&include_all_commits=true&rank_icon=github&disable_animations=true
           path: profile/stats.svg
           token: ${{ secrets.STATS_GITHUB_TOKEN }}
           fail_on_error: true
